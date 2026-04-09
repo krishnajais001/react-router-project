@@ -1,0 +1,93 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+/* App container */
+.app {
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e293b;
+  padding: 15px 40px;
+  color: white;
+}
+
+/* Logo */
+.nav h1 {
+  font-size: 24px;
+  
+}
+
+/* Nav list */
+.nav-list {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+/* Links */
+.nav-list a {
+  text-decoration: none;
+  color: #e2e8f0;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.nav-list a:hover {
+  color: #38bdf8;
+  transform: scale(1.1);
+}
+
+/* Page content */
+body {
+  background-color: #f1f5f9;
+}
+
+/* Add spacing below navbar */
+.app > div {
+  padding: 20px;
+}
+
+.content-box{
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+ justify-content: center;
+ align-items: center;
+    gap: 20px;
+    height: 93vh;
+}
+button {
+  border: none;
+  border-radius: 9999px;
+  padding: 10px 18px;
+  margin-right: 10px ;
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+
+}
+
+button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.15);
+}
